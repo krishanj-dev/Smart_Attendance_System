@@ -1,0 +1,21 @@
+--- FACULTIES ---
+ID: 1, Name: Faculty of Technology, Code: 'TECH'
+ID: 2, Name: Faculty of Applied Science, Code: 'SCI'
+ID: 3, Name: Faculty of Business Studies, Code: 'BUS'
+ID: 4, Name: Faculty of Arts and Humanities, Code: 'ARTS'
+ID: 5, Name: Faculty of Medicine, Code: 'MED'
+ID: 6, Name: Faculty of Law, Code: 'LAW'
+
+--- SUBJECTS ---
+ID: 8, Code: 1, Title: jn, Faculty Code: 'TECH'
+ID: 9, Code: 1234, Title: m, Faculty Code: 'TECH'
+ID: 12, Code: 2132, Title: data structure, Faculty Code: 'TECH'
+ID: 10, Code: 2134, Title: vffd, Faculty Code: 'TECH'
+ID: 11, Code: 2334, Title: dsa, Faculty Code: 'TECH'
+ID: 7, Code: 3134, Title: computer architecture, Faculty Code: 'TECH'
+ID: 5, Code: BUS101, Title: Introduction to Business, Faculty Code: 'BUS'
+ID: 1, Code: CS101, Title: Introduction to Computer Science, Faculty Code: 'TECH'
+ID: 2, Code: CS201, Title: Data Structures and Algorithms, Faculty Code: 'TECH'
+ID: 6, Code: ECON101, Title: Microeconomics, Faculty Code: 'BUS'
+ID: 3, Code: MATH101, Title: Calculus I, Faculty Code: 'SCI'
+ID: 4, Code: PHYS101, Title: Physics I, Faculty Code: 'SCI'

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Confirmation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px 8px 0 0;
+        }
+        .content {
+            background: #f8fafc;
+            padding: 30px;
+            border-radius: 0 0 8px 8px;
+        }
+        .status-badge {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 20px;
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+        .present { background-color: #10b981; }
+        .absent { background-color: #ef4444; }
+        .late { background-color: #f59e0b; }
+        .excused { background-color: #6b7280; }
+        .info-box {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #64748b;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎓 UOV Student Attendance Management</h1>
+        <p>Attendance Confirmation</p>
+    </div>
+
+    <div class="content">
+        <h2>Hello {{ student_name }}!</h2>
+
+        <p>Your attendance has been recorded for the following session:</p>
+
+        <div class="info-box">
+            <h3>📚 {{ subject_title }}</h3>
+            <p><strong>Course Code:</strong> {{ subject_code }}</p>
+            <p><strong>Date:</strong> {{ attendance_date }}</p>
+            <p><strong>Time:</strong> {{ attendance_time }}</p>
+            <p><strong>Status:</strong>
+                <span class="status-badge {{ status|lower }}">{{ status }}</span>
+            </p>
+        </div>
+
+        <div class="info-box">
+            <h3>📊 Your Current Attendance Summary</h3>
+            <p><strong>Total Classes:</strong> {{ total_classes }}</p>
+            <p><strong>Classes Attended:</strong> {{ attended_classes }}</p>
+            <p><strong>Attendance Percentage:</strong> {{ attendance_percentage }}%</p>
+
+            {% if attendance_percentage >= 80 %}
+                <p style="color: #10b981; font-weight: bold;">✅ You are eligible to sit for the exam!</p>
+            {% else %}
+                <p style="color: #ef4444; font-weight: bold;">⚠️ You need {{ classes_needed }} more classes to reach 80% eligibility.</p>
+            {% endif %}
+        </div>
+
+        <p>If you believe this attendance record is incorrect, please contact your faculty coordinator immediately.</p>
+
+        <div class="footer">
+            <p>This is an automated message from the UOV Student Attendance Management System.<br>
+            Please do not reply to this email.</p>
+            <p>© {{ current_year }} University of Vocational Technology</p>
+        </div>
+    </div>
+</body>
+</html>

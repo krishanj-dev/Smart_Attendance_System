@@ -1,0 +1,17 @@
+Found 4 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+F...
+======================================================================
+FAIL: test_mark_attendance_manual (attendance.tests.test_attendance_api.AttendanceAPITests.test_mark_attendance_manual)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\NEW PC\OneDrive\Desktop\Smart_attend2\backend\attendance\tests\test_attendance_api.py", line 47, in test_mark_attendance_manual
+    self.assertEqual(response.status_code, status.HTTP_200_OK, response.data)
+AssertionError: 500 != 200 : {'error': 'NOT NULL constraint failed: attendance_attendance.rfid_id'}
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.348s
+
+FAILED (failures=1)
+Destroying test database for alias 'default'...

@@ -1,0 +1,207 @@
+Found 4 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+EE.E
+======================================================================
+ERROR: test_mark_attendance_manual (attendance.tests.test_attendance_api.AttendanceAPITests.test_mark_attendance_manual)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\NEW PC\OneDrive\Desktop\Smart_attend2\backend\attendance\tests\test_attendance_api.py", line 46, in test_mark_attendance_manual
+    response = self.client.post(url, data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 296, in post
+    response = super().post(
+               ^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 210, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 234, in generic
+    return super().generic(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\test\client.py", line 609, in generic
+    return self.request(**r)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 286, in request
+    return super().request(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 238, in request
+    request = super().request(**kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\test\client.py", line 891, in request
+    self.check_exception(response)
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\test\client.py", line 738, in check_exception
+    raise exc_value
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\OneDrive\Desktop\Smart_attend2\backend\attendance\views.py", line 552, in post
+    serializer = serializers.MarkAttendanceSerializer(data=request.data)
+                 ^^^^^^^^^^^
+NameError: name 'serializers' is not defined
+
+======================================================================
+ERROR: test_mark_attendance_rfid (attendance.tests.test_attendance_api.AttendanceAPITests.test_mark_attendance_rfid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\NEW PC\OneDrive\Desktop\Smart_attend2\backend\attendance\tests\test_attendance_api.py", line 58, in test_mark_attendance_rfid
+    response = self.client.post(url, data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 296, in post
+    response = super().post(
+               ^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 210, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 234, in generic
+    return super().generic(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\test\client.py", line 609, in generic
+    return self.request(**r)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 286, in request
+    return super().request(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 238, in request
+    request = super().request(**kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\test\client.py", line 891, in request
+    self.check_exception(response)
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\test\client.py", line 738, in check_exception
+    raise exc_value
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\OneDrive\Desktop\Smart_attend2\backend\attendance\views.py", line 552, in post
+    serializer = serializers.MarkAttendanceSerializer(data=request.data)
+                 ^^^^^^^^^^^
+NameError: name 'serializers' is not defined
+
+======================================================================
+ERROR: test_todays_attendance_list (attendance.tests.test_attendance_api.AttendanceAPITests.test_todays_attendance_list)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\fields.py", line 446, in get_attribute
+    return get_attribute(instance, self.source_attrs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\fields.py", line 99, in get_attribute
+    if is_simple_callable(instance):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\fields.py", line 67, in is_simple_callable
+    raise BuiltinSignatureError(
+rest_framework.fields.BuiltinSignatureError: Built-in function signatures are not inspectable. Wrap the function call in a simple, pure Python function.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\NEW PC\OneDrive\Desktop\Smart_attend2\backend\attendance\tests\test_attendance_api.py", line 73, in test_todays_attendance_list
+    response = self.client.get(url)
+               ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 289, in get
+    response = super().get(path, data=data, **extra)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 206, in get
+    return self.generic('GET', path, **r)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 234, in generic
+    return super().generic(
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\test\client.py", line 609, in generic
+    return self.request(**r)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 286, in request
+    return super().request(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\test.py", line 238, in request
+    request = super().request(**kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\test\client.py", line 891, in request
+    self.check_exception(response)
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\test\client.py", line 738, in check_exception
+    raise exc_value
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\django\views\generic\base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\OneDrive\Desktop\Smart_attend2\backend\attendance\views.py", line 672, in get
+    return Response(serializer.data)
+                    ^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\serializers.py", line 768, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\serializers.py", line 253, in data
+    self._data = self.to_representation(self.instance)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\serializers.py", line 686, in to_representation
+    return [
+           ^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\serializers.py", line 687, in <listcomp>
+    self.child.to_representation(item) for item in iterable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\serializers.py", line 509, in to_representation
+    attribute = field.get_attribute(instance)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NEW PC\AppData\Roaming\Python\Python311\site-packages\rest_framework\fields.py", line 458, in get_attribute
+    raise type(exc)(msg)
+rest_framework.fields.BuiltinSignatureError: Field source for `AttendanceSerializer.date` maps to a built-in function type and is invalid. Define a property or method on the `Attendance` instance that wraps the call to the built-in function.
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.422s
+
+FAILED (errors=3)
+Destroying test database for alias 'default'...
